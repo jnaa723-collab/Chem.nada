@@ -418,7 +418,6 @@ main.bm{scroll-snap-type:y mandatory;scroll-behavior:smooth}
   <a href="#home">الرئيسية</a>
   <a href="#periodic">الجدول الدوري</a>
   <a href="#fields">مجالات الكيمياء</a>
-  <a href="#contact">تواصل أعضاء التدريس</a>
   <a href="#library">المكتبة الكيميائية</a>
   <a href="#beauty">جمال الكيمياء</a>
 </nav>
@@ -629,30 +628,6 @@ const fq=(f,i)=>`<div class="fc fq" data-field="${i}"><img class="fimg" alt="${f
 $('#fList').innerHTML=FIELDS.map(fq).join('');
 $('#hList').innerHTML=FIELDS.map(fq).join('');
 
-/* تواصل أعضاء التدريس (عدّل البيانات هنا) */
-const STAFF=[
-  {n:"أ.د. خديجة سعد عبيد بن نمشة",mail:"ksnamshah@imamu.edu.sa"},
-  {n:"أ.د. عيده سلمان سعد آل فراج",mail:"esalfarraj@imamu.edu.sa"},
-  {n:"أ.د. ياسمين جابر محمد أبو الريش",mail:"YGElReash@imamu.edu.sa"},
-  {n:"د. أحلام المولدي طيب القاسمي",mail:"amalkasme@imamu.edu.sa"},
-  {n:"د. آمال علي عواض المطيري",mail:"aamutairi@imamu.edu.sa"},
-  {n:"د. سحر شمس الدين محمد",mail:"SSAbdalla@imamu.edu.sa"},
-  {n:"د. ليلي سعد سعيد القرني",mail:"Lassalqarni@imamu.edu.sa"},
-  {n:"د. نهى يوسف عبد الواحد الأمين",mail:"NYElamin@imamu.edu.sa"},
-  {n:"د. وسام عبد الفتاح عبد العظيم عبد الفتاح",mail:"wabdulfatah@imamu.edu.sa"},
-  {n:"د. حنان مبارك عقلا الحسين",mail:"hmalhussain@imamu.edu.sa"},
-  {n:"د. مشاعل عبد الله سرحان الغامدي",mail:"Mabalghamdi@imamu.edu.sa"},
-  {n:"د. أروى سلطان سعيد القحطاني",mail:"arsalqahtani@imamu.edu.sa"},
-  {n:"د. أمل عبدالله عثمان العقيل",mail:"amkhaalageel@imamu.edu.sa"},
-  {n:"د. سعاد سعد أحمد الزهراني",mail:"SOAlzahrani@imamu.edu.sa"},
-  {n:"د. سندس عبد الله جابر المحمود",mail:"Salmahmoud@imamu.edu.sa"},
-  {n:"د. شذى سعد بن داوود",mail:"ssbindawood@imamu.edu.sa"},
-  {n:"د. عالية عبد الله محمد الشريف",mail:"aaalshareef@imamu.edu.sa"},
-  {n:"د. غادة عبد الله سعيد الجميح",mail:"galjomeh@imamu.edu.sa"},
-  {n:"د. نوره سفر سالم الغامدي",mail:"nsasaighamdi@imamu.edu.sa"},
-  {n:"د. هند غنيم محمد العتيبي",mail:"hgallotaibi@imamu.edu.sa"}
-];
-$('#sList').innerHTML=STAFF.map(s=>{const u='https://outlook.office.com/mail/deeplink/compose?to='+encodeURIComponent(s.mail);return `<div class="ct"><div class="nm">${s.n}<a class="ml" href="${u}" target="_blank" rel="noopener">${s.mail}</a></div><div class="ac"><a class="sb" href="${u}" target="_blank" rel="noopener" aria-label="إرسال بريد">✉</a><button class="sb" data-copy="${s.mail}">نسخ</button></div></div>`}).join('');
 
 /* نافذة محتوى البطاقة في المنتصف */
 const pop=$('#pop');
